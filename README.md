@@ -1,6 +1,6 @@
 # Ahmad Raza
 
-**Full-Stack Developer | SaaS Builder | AI Agent & Chatbot Developer**
+**Software Engineer | Full-Stack Developer | React, Next.js, Node.js, Django | AI Chatbots**
 
 📍 Bahrain | 💼 3.5+ Years Experience | 📧 ahmadrza.1110@gmail.com | [WhatsApp](https://wa.me/97334123546)
 
